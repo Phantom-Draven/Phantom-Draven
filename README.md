@@ -10,7 +10,8 @@ Certifications in IT. After working in those positions for a few years, I decide
 my associate's degree and then work on getting my bachelor's degree to better prepare me for the future
 in Cybersecurity. My focus is to either become a Cybersecurity Analyst or Cybersecurity Engineer.
 
-The purpose of creating this portfolio is to post the projects and home labs I'll be creating to showcase my growing cybersecurity skills. 
+The purpose of this page is to showcase my accomplishments and skills. I will also be creating a Cybersecurity Virtual Lab environments that
+I've created and configured for the purpose of penetration testing and strengthening my skills for Cybersecurity. 
 
 ## Skills
 
