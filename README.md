@@ -1,12 +1,16 @@
-# Edward DaSilva
+# Hi, I'm Ed
 <a href="https://www.linkedin.com/in/edwarddasilva93"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+I'm a student with an interest in technology and dedicated to solving puzzling issues. 
+Passionate about safeguarding threats against cyber attackers of all kinds.
 
 ## Objective
 
-Hello, I'm Edward DaSilva. I am a student at Bristol Community College in the Computer Information Systems program. 
-My main focus is Cybersecurity & Digital Forensics. I've been working in IT for 5 years in 
-Service Desk/Field Support positions. I started my journey in 2020 when I attended MyComputerCareer to get
-Certifications in IT. After working in the industry for a few years, I wanted to grow my career and decided to pursue a career in Cybersecurity. 
+I am a student at Bristol Community College in the Computer Information Systems program. 
+My main focus is Cybersecurity & Digital Forensics. I've been working in IT for several years with experience in Service Desk support
+and desktop support. Resolving many different types of issues from Application based issues to Network based issues. 
+I started my IT journey in 2020 by obtaining CompTIA and Microsoft Certifications. 
+After working in the industry for a few years, I wanted to grow my career and decided to pursue a career in Cybersecurity. 
 I decided to go back to school and get my associates degree and gain the knowledge and skills necessary to advance in this career. 
 
 I'm using GitHub as a portfolio tool to help showcase my accomplishments and skills I gain along the way along with school projects that I work on. 
