@@ -11,10 +11,8 @@ My main focus is Cybersecurity & Digital Forensics. I've been working in IT for 
 and desktop support. Resolving many different types of issues from Application based issues to Network based issues. 
 I started my IT journey in 2020 by obtaining CompTIA and Microsoft Certifications. 
 After working in the industry for a few years, I wanted to grow my career and decided to pursue a career in Cybersecurity. 
-I decided to go back to school and get my associates degree and gain the knowledge and skills necessary to advance in this career. 
+I'm eager to showcase the skills and knowledge I've acquried that will help me transition into the Cybersecurity field.
 
-I'm using GitHub as a portfolio tool to help showcase my accomplishments and skills I gain along the way along with school projects that I work on. 
-I'll be sharing Cybersecurity labs I've created and configured for the purpose of pentesting exercises, SOC Analyst building experiences, etc. 
 
 ## Skills
 
